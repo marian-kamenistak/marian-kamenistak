@@ -2,7 +2,7 @@
 
   **We build Silicon Valley-caliber leaders in the heart of Europe.**
 
-  Since 2019: 200+ engineering leaders mentored, 3,000+ sessions, 35+ fractional CTO projects across Europe, America,
+  Since 2019: 300+ engineering leaders mentored, 3,600+ 1:1 leadership sessions, 35+ fractional CTO projects across Europe, America,
   Asia and Australia.
 
   We focus on Product, Technical and People Leaders — augmenting them into **Leaders Worth Following**.
@@ -17,7 +17,7 @@
   ### What we do
 
   **Talent & Brand**
-  - [ELC Community](https://www.engineeringleaders.io/) — 1,700+ members, 12 monthly meetups (200+ each)
+  - [ELC Community](https://www.engineeringleaders.io/) — 4,000+ members, 12 meetups a year
   - [ELC Conference](https://elc-conference.io/) — 500+ attendees, 90% of the CE tech & product scene
 
   **Talent & eNPS**
@@ -82,4 +82,4 @@
 
   📢 **Speaker?** [Pick topics you love](https://www.engineeringleaders.io/open-topics)
 
-  👥 **Join 2k+ engineering leaders** → [engineeringleaders.io](https://www.engineeringleaders.io/)
+  👥 **Join 4,000+ engineering leaders** → [engineeringleaders.io](https://www.engineeringleaders.io/)
