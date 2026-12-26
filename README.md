@@ -2,7 +2,7 @@
 
   **We build Silicon Valley-caliber leaders in the heart of Europe.**
 
-  Since 2019: 300+ engineering leaders mentored, 3,600+ 1:1 leadership sessions, 35+ fractional CTO projects across Europe, America,
+  Since 2019: 360+ engineering leaders mentored, 3,600+ 1:1 leadership sessions, 35+ fractional CTO projects across Europe, America,
   Asia and Australia.
 
   We focus on Product, Technical and People Leaders — augmenting them into **Leaders Worth Following**.
